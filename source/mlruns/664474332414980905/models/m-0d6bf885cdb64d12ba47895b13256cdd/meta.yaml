@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/sunny/Desktop/Resume%20project/source/mlruns/664474332414980905/models/m-0d6bf885cdb64d12ba47895b13256cdd/artifacts
+creation_timestamp: 1753944542701
+experiment_id: '664474332414980905'
+last_updated_timestamp: 1753944545804
+model_id: m-0d6bf885cdb64d12ba47895b13256cdd
+model_type: null
+name: XGBOOST
+source_run_id: 306b9c4734034f2dbd3080ab6c56f19e
+status: 2
+status_message: null

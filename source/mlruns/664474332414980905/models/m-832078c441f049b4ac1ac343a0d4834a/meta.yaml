@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/sunny/Desktop/Resume%20project/source/mlruns/664474332414980905/models/m-832078c441f049b4ac1ac343a0d4834a/artifacts
+creation_timestamp: 1753944536480
+experiment_id: '664474332414980905'
+last_updated_timestamp: 1753944539495
+model_id: m-832078c441f049b4ac1ac343a0d4834a
+model_type: null
+name: random_forest
+source_run_id: c54d253299ff42c2803995bdb20ce381
+status: 2
+status_message: null

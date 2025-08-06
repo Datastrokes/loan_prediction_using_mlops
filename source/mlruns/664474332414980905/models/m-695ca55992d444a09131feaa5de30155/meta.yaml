@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/sunny/Desktop/Resume%20project/source/mlruns/664474332414980905/models/m-695ca55992d444a09131feaa5de30155/artifacts
+creation_timestamp: 1753944539697
+experiment_id: '664474332414980905'
+last_updated_timestamp: 1753944542468
+model_id: m-695ca55992d444a09131feaa5de30155
+model_type: null
+name: SVC
+source_run_id: c785fa52978d46edb26eaee25431eb4e
+status: 2
+status_message: null

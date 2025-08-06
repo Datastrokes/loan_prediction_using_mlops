@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/sunny/Desktop/Resume%20project/source/mlruns/664474332414980905/models/m-d830ac343d164bdca6199d06a5cddce4/artifacts
+creation_timestamp: 1753944531629
+experiment_id: '664474332414980905'
+last_updated_timestamp: 1753944536296
+model_id: m-d830ac343d164bdca6199d06a5cddce4
+model_type: null
+name: logistic_regression
+source_run_id: d4a08f710d934b2dae33a0b10685bf21
+status: 2
+status_message: null

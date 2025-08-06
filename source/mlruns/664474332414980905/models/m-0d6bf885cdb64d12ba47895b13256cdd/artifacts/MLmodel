@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/sunny/Desktop/Resume%20project/source/mlruns/664474332414980905/models/m-0d6bf885cdb64d12ba47895b13256cdd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.0
+mlflow_version: 3.1.1
+model_id: m-0d6bf885cdb64d12ba47895b13256cdd
+model_size_bytes: 167940
+model_uuid: m-0d6bf885cdb64d12ba47895b13256cdd
+prompts: null
+run_id: 306b9c4734034f2dbd3080ab6c56f19e
+utc_time_created: '2025-07-31 06:49:02.801052'
